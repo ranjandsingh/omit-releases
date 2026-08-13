@@ -1,0 +1,10 @@
+*.exe
+*.msi
+*.msix
+*.blockmap
+*.zip
+*.nupkg
+
+Thumbs.db
+Desktop.ini
+.DS_Store
